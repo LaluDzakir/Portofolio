@@ -21,7 +21,7 @@ export default function AboutPage() {
           {/* Foto Profil */}
           <div className="w-56 h-56 md:w-64 md:h-64 rounded-2xl overflow-hidden border border-gray-800 mx-auto lg:mx-0">
             <img
-              src="profile.jpg" /* Ganti nama ini dengan nama foto Anda di folder public */
+              src="/foto.jpg"
               alt="Lalu Muhammad Dzakir Amjad"
               className="w-full h-full object-cover"
             />

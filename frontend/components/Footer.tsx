@@ -3,7 +3,7 @@ import Link from "next/link";
 export default function Footer() {
   const socialLinks = [
     { href: "https://github.com/LaluDzakir", label: "GitHub" },
-    { href: "[https://linkedin.com](https://linkedin.com)", label: "LinkedIn" },
+    { href: "https://www.linkedin.com/in/lalu-muhammad-dzakir-a64438427/", label: "LinkedIn" },
   ];
 
   return (
